@@ -35,17 +35,17 @@ public class ContactService {
 	@Autowired
 	EazySchoolProps eazySchoolProps;
 
-	public boolean saveMessageDetails(Contact contact) {
-		boolean isSaved = false;
-		contact.setStatus(EazySchoolConstants.OPEN);
-//       contact.setCreatedBy(EazySchoolConstants.ANONYMOUS);
-//       contact.setCreatedAt(LocalDateTime.now());
-		Contact savedContact = contactRepository.save(contact);
-		if (null != savedContact && savedContact.getContactId() > 0) {
-			isSaved = true;
-		}
-		return isSaved;
-	}
+// 	public boolean saveMessageDetails(Contact contact) {
+// 		boolean isSaved = false;
+// 		contact.setStatus(EazySchoolConstants.OPEN);
+// //       contact.setCreatedBy(EazySchoolConstants.ANONYMOUS);
+// //       contact.setCreatedAt(LocalDateTime.now());
+// 		Contact savedContact = contactRepository.save(contact);
+// 		if (null != savedContact && savedContact.getContactId() > 0) {
+// 			isSaved = true;
+// 		}
+// 		return isSaved;
+// 	}
 
 	public boolean updateMsgStatus(int contactId) {
 		boolean isUpdated = false;
