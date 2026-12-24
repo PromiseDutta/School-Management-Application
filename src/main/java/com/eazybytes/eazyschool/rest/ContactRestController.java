@@ -37,7 +37,7 @@ import lombok.extern.slf4j.Slf4j;
 @RequestMapping(path = "/api/contact",produces = {MediaType.APPLICATION_JSON_VALUE,MediaType.APPLICATION_XML_VALUE})
 @CrossOrigin(origins="*")
 public class ContactRestController {
-
+//JUST A GITHUB CHANGE
 	@Autowired
 	ContactRepository contactRepository;
 
